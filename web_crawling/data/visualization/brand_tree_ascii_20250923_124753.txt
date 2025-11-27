@@ -1,0 +1,7 @@
+🌳 All Brands
+   Total: 10 products
+   ────────────────────────────────────────
+    └── 🏷️  Bioré (10 products)
+        ├── 📁 Other (6 products)
+        ├── 📁 Accessories (3 products)
+        └── 📁 Beauty (1 products)

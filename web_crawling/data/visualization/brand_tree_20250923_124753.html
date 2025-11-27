@@ -1,0 +1,643 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brand Tree - mykaoshop.com</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .header p {
+            opacity: 0.9;
+            font-size: 1.1em;
+        }
+        
+        .stats-bar {
+            display: flex;
+            justify-content: space-around;
+            background: #f8f9fa;
+            padding: 20px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        
+        .stat-label {
+            color: #6c757d;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .controls {
+            padding: 20px;
+            background: #f8f9fa;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .search-box {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+        }
+        
+        .search-box:focus {
+            outline: none;
+            border-color: #3498db;
+        }
+        
+        .tree-container {
+            padding: 30px;
+            background: white;
+            max-height: 800px;
+            overflow-y: auto;
+        }
+        
+        .tree-node {
+            margin: 5px 0;
+            transition: all 0.3s ease;
+        }
+        
+        .node-content {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        
+        .node-content:hover {
+            background: #f8f9fa;
+            transform: translateX(5px);
+        }
+        
+        .node-content.brand {
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            border-left-color: #2196f3;
+            font-weight: 600;
+            font-size: 1.1em;
+        }
+        
+        .node-content.category {
+            background: linear-gradient(135deg, #e8f5e8, #c8e6c8);
+            border-left-color: #4caf50;
+            font-weight: 500;
+            margin-left: 20px;
+        }
+        
+        .node-content.product {
+            background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+            border-left-color: #9c27b0;
+            margin-left: 40px;
+        }
+        
+        .node-icon {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        
+        .node-name {
+            flex: 1;
+            font-weight: inherit;
+        }
+        
+        .node-info {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        
+        .product-count {
+            background: #6c757d;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: 500;
+        }
+        
+        .price-tag {
+            background: #28a745;
+            color: white;
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 0.8em;
+            font-weight: 500;
+        }
+        
+        .expand-btn {
+            background: none;
+            border: none;
+            font-size: 1.2em;
+            cursor: pointer;
+            padding: 5px;
+            border-radius: 50%;
+            transition: background 0.3s;
+            margin-right: 5px;
+        }
+        
+        .expand-btn:hover {
+            background: rgba(0,0,0,0.1);
+        }
+        
+        .children {
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        
+        .children.collapsed {
+            max-height: 0;
+        }
+        
+        .children.expanded {
+            max-height: 2000px;
+        }
+        
+        .no-results {
+            text-align: center;
+            padding: 50px;
+            color: #6c757d;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Brand Tree - mykaoshop.com</h1>
+            <p>Interactive Brand Hierarchy from Crawled Data</p>
+        </div>
+        
+        <div class="stats-bar" id="statsBar">
+            <div class="stat">
+                <div class="stat-number" id="totalBrands">0</div>
+                <div class="stat-label">Brands</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number" id="totalCategories">0</div>
+                <div class="stat-label">Categories</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number" id="totalProducts">0</div>
+                <div class="stat-label">Products</div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <input 
+                type="text" 
+                class="search-box" 
+                id="searchBox"
+                placeholder="Search brands, categories, or products..."
+            />
+        </div>
+        
+        <div class="tree-container" id="treeContainer">
+            <!-- Tree will be populated by JavaScript -->
+        </div>
+    </div>
+
+    <script>
+        // Brand tree data
+        const brandTreeData = {
+  "name": "All Brands",
+  "type": "root",
+  "children": [
+    {
+      "name": "Bioré",
+      "type": "brand",
+      "product_count": 10,
+      "children": [
+        {
+          "name": "Other",
+          "type": "category",
+          "product_count": 6,
+          "products": [
+            {
+              "id": "5295b912-c57b-4224-bf35-ea5631e9216f",
+              "title": "Oil Control Charcoal Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-oil-control-charcoal-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "9a360097-f80b-49e0-b6ab-2723a38d4bce",
+              "title": "Men's Oil Control Charcoal Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-mens-oil-control-charcoal-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "e236f84d-c319-40ef-9fc6-d227f723980d",
+              "title": "Nose+Face Deep Cleansing Pore Strips",
+              "price": "10.99",
+              "url": "https://mykaoshop.com/products/biore-nose-face-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "b264df10-1c75-45cf-937d-b0ce22058b80",
+              "title": "Day or Night Blemish Patches",
+              "price": "10.99",
+              "url": "https://mykaoshop.com/products/biore-day-or-night-blemish-patches-30-ct",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "faa8783b-ee54-4ab1-8574-c2974a021674",
+              "title": "The Original Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-the-original-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "ec362ab0-cf50-435e-bb10-09453e40e2d1",
+              "title": "Blackheads and Whiteheads Bundle",
+              "price": "17.08",
+              "url": "https://mykaoshop.com/products/biore-blackheads-and-whiteheads-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ],
+          "representative_products": [
+            {
+              "id": "5295b912-c57b-4224-bf35-ea5631e9216f",
+              "title": "Oil Control Charcoal Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-oil-control-charcoal-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "9a360097-f80b-49e0-b6ab-2723a38d4bce",
+              "title": "Men's Oil Control Charcoal Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-mens-oil-control-charcoal-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "type": "category",
+          "product_count": 3,
+          "products": [
+            {
+              "id": "dbb89768-5999-44f5-ba35-c976d3cf1939",
+              "title": "Bioré Gift Card",
+              "price": "10.0",
+              "url": "https://mykaoshop.com/products/biore-gift-card",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "2cb0d6b9-e77e-43ea-8361-25b76c06ac64",
+              "title": "Pore Refining Bubbling Nose Mask",
+              "price": "17.99",
+              "url": "https://mykaoshop.com/products/pore-refining-bubbling-nose-mask",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "f04fd13d-02fe-4794-8509-0f3c6d96b382",
+              "title": "Pore Strip Best Sellers Trial Bundle",
+              "price": "19.99",
+              "url": "https://mykaoshop.com/products/pore-strip-trial-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ],
+          "representative_products": [
+            {
+              "id": "2cb0d6b9-e77e-43ea-8361-25b76c06ac64",
+              "title": "Pore Refining Bubbling Nose Mask",
+              "price": "17.99",
+              "url": "https://mykaoshop.com/products/pore-refining-bubbling-nose-mask",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "f04fd13d-02fe-4794-8509-0f3c6d96b382",
+              "title": "Pore Strip Best Sellers Trial Bundle",
+              "price": "19.99",
+              "url": "https://mykaoshop.com/products/pore-strip-trial-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ]
+        },
+        {
+          "name": "Beauty",
+          "type": "category",
+          "product_count": 1,
+          "products": [
+            {
+              "id": "5e11544e-6175-42ed-91ce-988c802df78e",
+              "title": "Value Size Best Sellers Bundle",
+              "price": "24.28",
+              "url": "https://mykaoshop.com/products/biore-value-size-best-sellers-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ],
+          "representative_products": [
+            {
+              "id": "5e11544e-6175-42ed-91ce-988c802df78e",
+              "title": "Value Size Best Sellers Bundle",
+              "price": "24.28",
+              "url": "https://mykaoshop.com/products/biore-value-size-best-sellers-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ]
+        }
+      ],
+      "representative_products": [
+        {
+          "id": "5295b912-c57b-4224-bf35-ea5631e9216f",
+          "title": "Oil Control Charcoal Deep Cleansing Pore Strips",
+          "price": "7.99",
+          "url": "https://mykaoshop.com/products/biore-oil-control-charcoal-deep-cleansing-pore-strips",
+          "image": null,
+          "brand": "Bioré"
+        },
+        {
+          "id": "9a360097-f80b-49e0-b6ab-2723a38d4bce",
+          "title": "Men's Oil Control Charcoal Deep Cleansing Pore Strips",
+          "price": "7.99",
+          "url": "https://mykaoshop.com/products/biore-mens-oil-control-charcoal-deep-cleansing-pore-strips",
+          "image": null,
+          "brand": "Bioré"
+        },
+        {
+          "id": "e236f84d-c319-40ef-9fc6-d227f723980d",
+          "title": "Nose+Face Deep Cleansing Pore Strips",
+          "price": "10.99",
+          "url": "https://mykaoshop.com/products/biore-nose-face-deep-cleansing-pore-strips",
+          "image": null,
+          "brand": "Bioré"
+        }
+      ]
+    }
+  ],
+  "product_count": 10
+};
+        
+        // Global state
+        let expandedNodes = new Set();
+        let searchTerm = '';
+        
+        // Initialize the visualization
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeTree();
+            setupEventListeners();
+            updateStats();
+        });
+        
+        function initializeTree() {
+            renderTree(brandTreeData);
+        }
+        
+        function setupEventListeners() {
+            const searchBox = document.getElementById('searchBox');
+            searchBox.addEventListener('input', function(e) {
+                searchTerm = e.target.value.toLowerCase();
+                renderTree(brandTreeData);
+            });
+        }
+        
+        function renderTree(tree) {
+            const container = document.getElementById('treeContainer');
+            container.innerHTML = '';
+            
+            if (!tree || !tree.children) {
+                container.innerHTML = '<div class="no-results">No data available</div>';
+                return;
+            }
+            
+            // Filter tree based on search
+            const filteredTree = searchTerm ? filterTree(tree, searchTerm) : tree;
+            
+            if (!filteredTree || (filteredTree.children && filteredTree.children.length === 0)) {
+                container.innerHTML = '<div class="no-results">No results found</div>';
+                return;
+            }
+            
+            // Render children (brands)
+            if (filteredTree.children) {
+                filteredTree.children.forEach(child => {
+                    container.appendChild(createTreeNode(child));
+                });
+            }
+        }
+        
+        function createTreeNode(node) {
+            const nodeDiv = document.createElement('div');
+            nodeDiv.className = 'tree-node';
+            
+            const contentDiv = document.createElement('div');
+            contentDiv.className = `node-content ${node.type}`;
+            
+            // Expand/collapse button
+            if (node.children && node.children.length > 0) {
+                const expandBtn = document.createElement('button');
+                expandBtn.className = 'expand-btn';
+                expandBtn.innerHTML = expandedNodes.has(node.name) ? '▼' : '▶';
+                expandBtn.onclick = (e) => {
+                    e.stopPropagation();
+                    toggleNode(node.name, nodeDiv);
+                };
+                contentDiv.appendChild(expandBtn);
+            } else {
+                const spacer = document.createElement('span');
+                spacer.style.width = '30px';
+                spacer.style.display = 'inline-block';
+                contentDiv.appendChild(spacer);
+            }
+            
+            // Icon
+            const iconSpan = document.createElement('span');
+            iconSpan.className = 'node-icon';
+            const icons = {
+                'brand': '🏷️',
+                'category': '📁',
+                'product': '📦'
+            };
+            iconSpan.innerHTML = icons[node.type] || '📄';
+            contentDiv.appendChild(iconSpan);
+            
+            // Name
+            const nameSpan = document.createElement('span');
+            nameSpan.className = 'node-name';
+            nameSpan.textContent = node.name;
+            contentDiv.appendChild(nameSpan);
+            
+            // Info section
+            const infoDiv = document.createElement('div');
+            infoDiv.className = 'node-info';
+            
+            // Product count
+            if (node.product_count > 0) {
+                const countSpan = document.createElement('span');
+                countSpan.className = 'product-count';
+                countSpan.textContent = `${node.product_count} product${node.product_count !== 1 ? 's' : ''}`;
+                infoDiv.appendChild(countSpan);
+            }
+            
+            // Price info
+            if (node.type === 'product' && node.data && node.data.price) {
+                const priceSpan = document.createElement('span');
+                priceSpan.className = 'price-tag';
+                priceSpan.textContent = `$${node.data.price}`;
+                infoDiv.appendChild(priceSpan);
+            } else if (node.type === 'category' && node.data && node.data.avg_price) {
+                const avgPriceSpan = document.createElement('span');
+                avgPriceSpan.className = 'price-tag';
+                avgPriceSpan.textContent = `Avg: $${node.data.avg_price.toFixed(2)}`;
+                infoDiv.appendChild(avgPriceSpan);
+            }
+            
+            contentDiv.appendChild(infoDiv);
+            nodeDiv.appendChild(contentDiv);
+            
+            // Children container
+            if (node.children && node.children.length > 0) {
+                const childrenDiv = document.createElement('div');
+                childrenDiv.className = `children ${expandedNodes.has(node.name) ? 'expanded' : 'collapsed'}`;
+                
+                node.children.forEach(child => {
+                    childrenDiv.appendChild(createTreeNode(child));
+                });
+                
+                nodeDiv.appendChild(childrenDiv);
+            }
+            
+            return nodeDiv;
+        }
+        
+        function toggleNode(nodeName, nodeDiv) {
+            const childrenDiv = nodeDiv.querySelector('.children');
+            const expandBtn = nodeDiv.querySelector('.expand-btn');
+            
+            if (expandedNodes.has(nodeName)) {
+                expandedNodes.delete(nodeName);
+                childrenDiv.className = 'children collapsed';
+                expandBtn.innerHTML = '▶';
+            } else {
+                expandedNodes.add(nodeName);
+                childrenDiv.className = 'children expanded';
+                expandBtn.innerHTML = '▼';
+            }
+        }
+        
+        function filterTree(node, term) {
+            if (!term) return node;
+            
+            const matchesSearch = node.name.toLowerCase().includes(term);
+            
+            if (node.type === 'product') {
+                return matchesSearch ? node : null;
+            }
+            
+            const filteredChildren = node.children
+                ?.map(child => filterTree(child, term))
+                .filter(child => child !== null) || [];
+            
+            if (matchesSearch || filteredChildren.length > 0) {
+                return {
+                    ...node,
+                    children: filteredChildren
+                };
+            }
+            
+            return null;
+        }
+        
+        function updateStats() {
+            let totalBrands = 0;
+            let totalCategories = 0;
+            let totalProducts = 0;
+            
+            if (brandTreeData && brandTreeData.children) {
+                totalBrands = brandTreeData.children.length;
+                
+                brandTreeData.children.forEach(brand => {
+                    if (brand.children) {
+                        totalCategories += brand.children.length;
+                        brand.children.forEach(category => {
+                            if (category.children) {
+                                totalProducts += category.children.length;
+                            }
+                        });
+                    }
+                });
+            }
+            
+            document.getElementById('totalBrands').textContent = totalBrands;
+            document.getElementById('totalCategories').textContent = totalCategories;
+            document.getElementById('totalProducts').textContent = totalProducts;
+        }
+        
+        // Auto-expand first level on load
+        setTimeout(() => {
+            if (brandTreeData && brandTreeData.children) {
+                brandTreeData.children.slice(0, 3).forEach(brand => {
+                    expandedNodes.add(brand.name);
+                });
+                renderTree(brandTreeData);
+            }
+        }, 100);
+    </script>
+</body>
+</html>

@@ -1,0 +1,357 @@
+{
+  "brand_tree": {
+    "brand": "Bior\u00e9",
+    "total_products": 20,
+    "categories": {
+      "General Skincare": {
+        "products": [
+          {
+            "name": "Product 1",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.512271"
+          },
+          {
+            "name": "Product 2",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.512762"
+          },
+          {
+            "name": "Product 3",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.513158"
+          },
+          {
+            "name": "Product 4",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.513560"
+          },
+          {
+            "name": "Product 5",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.513846"
+          },
+          {
+            "name": "Product 6",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.514113"
+          },
+          {
+            "name": "Product 7",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.514364"
+          },
+          {
+            "name": "Product 8",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.514630"
+          },
+          {
+            "name": "Product 9",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.514892"
+          },
+          {
+            "name": "Product 10",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.515129"
+          },
+          {
+            "name": "Product 11",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.515359"
+          },
+          {
+            "name": "Product 12",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.515595"
+          },
+          {
+            "name": "Product 13",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.516017"
+          },
+          {
+            "name": "Product 14",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.516355"
+          },
+          {
+            "name": "Product 15",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.516644"
+          },
+          {
+            "name": "Product 16",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.516939"
+          },
+          {
+            "name": "Product 17",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.517197"
+          },
+          {
+            "name": "Product 18",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.517433"
+          },
+          {
+            "name": "Product 19",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.517672"
+          },
+          {
+            "name": "Product 20",
+            "category": "General Skincare",
+            "subcategory": "Specialized",
+            "description": "Skincare product",
+            "image_url": null,
+            "extracted_at": "2025-09-19T11:59:10.517909"
+          }
+        ],
+        "product_count": 20,
+        "subcategories": {
+          "Specialized": [
+            {
+              "name": "Product 1",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.512271"
+            },
+            {
+              "name": "Product 2",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.512762"
+            },
+            {
+              "name": "Product 3",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.513158"
+            },
+            {
+              "name": "Product 4",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.513560"
+            },
+            {
+              "name": "Product 5",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.513846"
+            },
+            {
+              "name": "Product 6",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.514113"
+            },
+            {
+              "name": "Product 7",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.514364"
+            },
+            {
+              "name": "Product 8",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.514630"
+            },
+            {
+              "name": "Product 9",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.514892"
+            },
+            {
+              "name": "Product 10",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.515129"
+            },
+            {
+              "name": "Product 11",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.515359"
+            },
+            {
+              "name": "Product 12",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.515595"
+            },
+            {
+              "name": "Product 13",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.516017"
+            },
+            {
+              "name": "Product 14",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.516355"
+            },
+            {
+              "name": "Product 15",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.516644"
+            },
+            {
+              "name": "Product 16",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.516939"
+            },
+            {
+              "name": "Product 17",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.517197"
+            },
+            {
+              "name": "Product 18",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.517433"
+            },
+            {
+              "name": "Product 19",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.517672"
+            },
+            {
+              "name": "Product 20",
+              "category": "General Skincare",
+              "subcategory": "Specialized",
+              "description": "Skincare product",
+              "image_url": null,
+              "extracted_at": "2025-09-19T11:59:10.517909"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "analysis_results": {
+    "portfolio_size": 20,
+    "category_count": 1,
+    "subcategory_count": 1,
+    "dominant_category": {
+      "name": "General Skincare",
+      "count": 20,
+      "percentage": 100.0
+    },
+    "category_distribution": {
+      "General Skincare": 20
+    },
+    "subcategory_distribution": {
+      "Specialized": 20
+    },
+    "insights": [
+      "Portfolio heavily concentrated in General Skincare (100.0%)"
+    ],
+    "analysis_date": "2025-09-19T11:59:10.518350"
+  }
+}

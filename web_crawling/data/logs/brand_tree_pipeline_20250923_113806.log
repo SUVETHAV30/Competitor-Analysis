@@ -1,0 +1,60 @@
+2025-09-23 11:38:06 | __main__ | INFO | __init__:28 | Initializing BrandTreeOrchestrator
+2025-09-23 11:38:06 | __main__ | INFO | __init__:48 | BrandTreeOrchestrator initialized successfully
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:93 | ================================================================================
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:94 | 🚀 STARTING BRAND TREE BUILDER PIPELINE
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:95 | ================================================================================
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:96 | Seed URL: https://mykaoshop.com/pages/biore
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:97 | Max pages: 100
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:98 | Storage directory: data
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:104 | --------------------------------------------------
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:105 | 📡 STEP 1: CRAWLING WEBSITE
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:106 | --------------------------------------------------
+2025-09-23 11:38:06 | __main__ | INFO | run_full_pipeline:110 | Crawler initialized with max_pages=100, max_depth=3
+2025-09-23 11:39:18 | __main__ | INFO | run_full_pipeline:116 | ✅ Crawling completed in 0:01:11.668101
+2025-09-23 11:39:18 | __main__ | INFO | run_full_pipeline:117 | ✅ Successfully crawled 100 pages
+2025-09-23 11:39:18 | __main__ | INFO | run_full_pipeline:124 | --------------------------------------------------
+2025-09-23 11:39:18 | __main__ | INFO | run_full_pipeline:125 | 🔍 STEP 2: PROCESSING PAGES FOR PRODUCTS
+2025-09-23 11:39:18 | __main__ | INFO | run_full_pipeline:126 | --------------------------------------------------
+2025-09-23 11:39:18 | __main__ | INFO | _process_all_pages:189 | Starting to process 100 pages
+2025-09-23 11:39:18 | __main__ | INFO | _process_all_pages:198 | Processing page 1/100 (0.0%)
+2025-09-23 11:39:29 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/biore-blackheads-and-whiteheads-bundle (confidence: 0.85)
+2025-09-23 11:39:31 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/biore-value-size-best-sellers-bundle (confidence: 0.85)
+2025-09-23 11:39:32 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/pore-strip-trial-bundle (confidence: 0.85)
+2025-09-23 11:39:35 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/biore-the-original-deep-cleansing-pore-strips (confidence: 0.85)
+2025-09-23 11:39:37 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/biore-day-or-night-blemish-patches-30-ct (confidence: 0.85)
+2025-09-23 11:39:38 | __main__ | INFO | _process_all_pages:198 | Processing page 51/100 (50.0%)
+2025-09-23 11:39:38 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/pore-refining-bubbling-nose-mask (confidence: 0.85)
+2025-09-23 11:39:41 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/biore-nose-face-deep-cleansing-pore-strips (confidence: 0.85)
+2025-09-23 11:39:42 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/biore-mens-oil-control-charcoal-deep-cleansing-pore-strips (confidence: 0.85)
+2025-09-23 11:39:43 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/biore-oil-control-charcoal-deep-cleansing-pore-strips (confidence: 0.85)
+2025-09-23 11:39:46 | __main__ | INFO | _process_all_pages:219 | Found product page: https://mykaoshop.com/products/biore-gift-card (confidence: 0.85)
+2025-09-23 11:39:56 | __main__ | INFO | _process_all_pages:243 | Page processing summary:
+2025-09-23 11:39:56 | __main__ | INFO | _process_all_pages:244 |   - Total pages processed: 100
+2025-09-23 11:39:56 | __main__ | INFO | _process_all_pages:245 |   - Product pages found: 10
+2025-09-23 11:39:56 | __main__ | INFO | _process_all_pages:246 |   - Products extracted: 10
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:132 | ✅ Page processing completed in 0:00:37.971285
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:133 | ✅ Found 10 products
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:139 | --------------------------------------------------
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:140 | 🌳 STEP 3: BUILDING BRAND TREE
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:141 | --------------------------------------------------
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:145 | Retrieved 10 products from storage
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:151 | ✅ Brand tree building completed in 0:00:00.002483
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:152 | ✅ Identified 1 brands
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:155 | --------------------------------------------------
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:156 | 💾 STEP 4: SAVING RESULTS
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:157 | --------------------------------------------------
+2025-09-23 11:39:56 | __main__ | INFO | _save_results:291 | ✅ JSON results saved to data\brand_tree.json
+2025-09-23 11:39:56 | __main__ | INFO | _save_results:298 | ✅ CSV export saved to data\brand_tree.csv
+2025-09-23 11:39:56 | __main__ | INFO | _save_results:301 | ✅ Database available at data\brand_tree.db
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:163 | ✅ Results saving completed in 0:00:00.002580
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:167 | ================================================================================
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:168 | 🎉 PIPELINE COMPLETED SUCCESSFULLY!
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:169 | ================================================================================
+2025-09-23 11:39:56 | __main__ | INFO | run_full_pipeline:170 | Total execution time: 0:01:49.649642
+2025-09-23 11:39:56 | __main__ | INFO | _log_final_stats:324 | 📊 FINAL STATISTICS:
+2025-09-23 11:39:56 | __main__ | INFO | _log_final_stats:325 |   Pages crawled: 100
+2025-09-23 11:39:56 | __main__ | INFO | _log_final_stats:326 |   Products found: 10
+2025-09-23 11:39:56 | __main__ | INFO | _log_final_stats:327 |   Images processed: 10
+2025-09-23 11:39:56 | __main__ | INFO | _log_final_stats:328 |   Brands identified: 1
+2025-09-23 11:39:56 | __main__ | INFO | _log_final_stats:329 |   Errors encountered: 0
+2025-09-23 11:39:56 | __main__ | INFO | _log_final_stats:330 |   Warnings: 0

@@ -1,0 +1,187 @@
+{
+  "name": "All Brands",
+  "type": "root",
+  "children": [
+    {
+      "name": "Bioré",
+      "type": "brand",
+      "product_count": 10,
+      "children": [
+        {
+          "name": "Other",
+          "type": "category",
+          "product_count": 6,
+          "products": [
+            {
+              "id": "5295b912-c57b-4224-bf35-ea5631e9216f",
+              "title": "Oil Control Charcoal Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-oil-control-charcoal-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "9a360097-f80b-49e0-b6ab-2723a38d4bce",
+              "title": "Men's Oil Control Charcoal Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-mens-oil-control-charcoal-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "e236f84d-c319-40ef-9fc6-d227f723980d",
+              "title": "Nose+Face Deep Cleansing Pore Strips",
+              "price": "10.99",
+              "url": "https://mykaoshop.com/products/biore-nose-face-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "b264df10-1c75-45cf-937d-b0ce22058b80",
+              "title": "Day or Night Blemish Patches",
+              "price": "10.99",
+              "url": "https://mykaoshop.com/products/biore-day-or-night-blemish-patches-30-ct",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "faa8783b-ee54-4ab1-8574-c2974a021674",
+              "title": "The Original Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-the-original-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "ec362ab0-cf50-435e-bb10-09453e40e2d1",
+              "title": "Blackheads and Whiteheads Bundle",
+              "price": "17.08",
+              "url": "https://mykaoshop.com/products/biore-blackheads-and-whiteheads-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ],
+          "representative_products": [
+            {
+              "id": "5295b912-c57b-4224-bf35-ea5631e9216f",
+              "title": "Oil Control Charcoal Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-oil-control-charcoal-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "9a360097-f80b-49e0-b6ab-2723a38d4bce",
+              "title": "Men's Oil Control Charcoal Deep Cleansing Pore Strips",
+              "price": "7.99",
+              "url": "https://mykaoshop.com/products/biore-mens-oil-control-charcoal-deep-cleansing-pore-strips",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ]
+        },
+        {
+          "name": "Accessories",
+          "type": "category",
+          "product_count": 3,
+          "products": [
+            {
+              "id": "dbb89768-5999-44f5-ba35-c976d3cf1939",
+              "title": "Bioré Gift Card",
+              "price": "10.0",
+              "url": "https://mykaoshop.com/products/biore-gift-card",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "2cb0d6b9-e77e-43ea-8361-25b76c06ac64",
+              "title": "Pore Refining Bubbling Nose Mask",
+              "price": "17.99",
+              "url": "https://mykaoshop.com/products/pore-refining-bubbling-nose-mask",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "f04fd13d-02fe-4794-8509-0f3c6d96b382",
+              "title": "Pore Strip Best Sellers Trial Bundle",
+              "price": "19.99",
+              "url": "https://mykaoshop.com/products/pore-strip-trial-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ],
+          "representative_products": [
+            {
+              "id": "2cb0d6b9-e77e-43ea-8361-25b76c06ac64",
+              "title": "Pore Refining Bubbling Nose Mask",
+              "price": "17.99",
+              "url": "https://mykaoshop.com/products/pore-refining-bubbling-nose-mask",
+              "image": null,
+              "brand": "Bioré"
+            },
+            {
+              "id": "f04fd13d-02fe-4794-8509-0f3c6d96b382",
+              "title": "Pore Strip Best Sellers Trial Bundle",
+              "price": "19.99",
+              "url": "https://mykaoshop.com/products/pore-strip-trial-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ]
+        },
+        {
+          "name": "Beauty",
+          "type": "category",
+          "product_count": 1,
+          "products": [
+            {
+              "id": "5e11544e-6175-42ed-91ce-988c802df78e",
+              "title": "Value Size Best Sellers Bundle",
+              "price": "24.28",
+              "url": "https://mykaoshop.com/products/biore-value-size-best-sellers-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ],
+          "representative_products": [
+            {
+              "id": "5e11544e-6175-42ed-91ce-988c802df78e",
+              "title": "Value Size Best Sellers Bundle",
+              "price": "24.28",
+              "url": "https://mykaoshop.com/products/biore-value-size-best-sellers-bundle",
+              "image": null,
+              "brand": "Bioré"
+            }
+          ]
+        }
+      ],
+      "representative_products": [
+        {
+          "id": "5295b912-c57b-4224-bf35-ea5631e9216f",
+          "title": "Oil Control Charcoal Deep Cleansing Pore Strips",
+          "price": "7.99",
+          "url": "https://mykaoshop.com/products/biore-oil-control-charcoal-deep-cleansing-pore-strips",
+          "image": null,
+          "brand": "Bioré"
+        },
+        {
+          "id": "9a360097-f80b-49e0-b6ab-2723a38d4bce",
+          "title": "Men's Oil Control Charcoal Deep Cleansing Pore Strips",
+          "price": "7.99",
+          "url": "https://mykaoshop.com/products/biore-mens-oil-control-charcoal-deep-cleansing-pore-strips",
+          "image": null,
+          "brand": "Bioré"
+        },
+        {
+          "id": "e236f84d-c319-40ef-9fc6-d227f723980d",
+          "title": "Nose+Face Deep Cleansing Pore Strips",
+          "price": "10.99",
+          "url": "https://mykaoshop.com/products/biore-nose-face-deep-cleansing-pore-strips",
+          "image": null,
+          "brand": "Bioré"
+        }
+      ]
+    }
+  ],
+  "product_count": 10
+}

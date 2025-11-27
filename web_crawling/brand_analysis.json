@@ -1,0 +1,626 @@
+{
+  "taglines": [
+    {
+      "text": "LAST CHANCE TO BUY",
+      "tag": "h1",
+      "context": "Header"
+    },
+    {
+      "text": "FREE YOUR PORES",
+      "tag": "h2",
+      "context": "Header"
+    },
+    {
+      "text": "SHOP PORE STRIPS",
+      "tag": "h2",
+      "context": "Header"
+    },
+    {
+      "text": "EARN REWARDS",
+      "tag": "h2",
+      "context": "Header"
+    },
+    {
+      "text": "OUR IMPACT ON MENTAL HEALTH",
+      "tag": "h2",
+      "context": "Header"
+    },
+    {
+      "text": "BIORÈ IN ACTION",
+      "tag": "h2",
+      "context": "Header"
+    },
+    {
+      "text": "IN THE PRESS",
+      "tag": "h2",
+      "context": "Header"
+    },
+    {
+      "text": "STEP 1: JOIN",
+      "tag": "h3",
+      "context": "Header"
+    },
+    {
+      "text": "STEP 2: EARN",
+      "tag": "h3",
+      "context": "Header"
+    },
+    {
+      "text": "STEP 3: REDEEM",
+      "tag": "h3",
+      "context": "Header"
+    },
+    {
+      "text": "IT WORKS",
+      "tag": "h3",
+      "context": "Header"
+    },
+    {
+      "text": "OUR SOCIAL IMPACT",
+      "tag": "h3",
+      "context": "Header"
+    },
+    {
+      "text": "TRANSPARENCY",
+      "tag": "h3",
+      "context": "Header"
+    },
+    {
+      "text": "OUR SUSTAINABILITY COMMITMENT",
+      "tag": "h3",
+      "context": "Header"
+    },
+    {
+      "text": "LET'S KEEP IN TOUCH",
+      "tag": "h3",
+      "context": "Header"
+    },
+    {
+      "text": "#008000",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#limoniapps",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#ff0404",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#939598",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#e0e0e0",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#eee",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#334fb4",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#mental",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#323232",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#4E4D4E",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#000000",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#bbb",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#cfcfcf",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#clip0_1515_9510",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#222",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#575757",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#162731",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#whole",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#CFD5DD",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#FF5200",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#reviews",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#ffffff",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#LimoniApps",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#34BD89",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#PopupModal",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#f3f3ef",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#1D285C",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#star",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#main",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#FFFFFF",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#222222",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#cart",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#DF1B71",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#000",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#00ADBB",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#845532",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#0F2D53",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#7b7b7b",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#pore",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#E5E7EB",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#F3F5F6",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#0d9488",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#f00",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#shopify",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#getthatshitout",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#0f2d53",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#71717160",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#GETTHATSHITOUT",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#E7E7E3",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#ddd",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#333333",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#757575",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#6e6e6e",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#0950C4",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#333",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#969696",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#f4f4f4",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#555",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#0074D8",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#shop",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#aaa",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#b0daf5",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#888",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#f3f5f6",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#bcb9dc",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#fff",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#3342a1",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#636363",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#ccc",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#E1248E",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#07c25f",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#skincare",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#3a3a3a",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#icon",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#slidecarthq",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#0C5D68",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#sustainability",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#eef2f7",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#ff0000",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#4e4d4e",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#D6DD7D",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#00818A",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#3F3F3F",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#MainContent",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#717171",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#1f2021",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#b0b0b0",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#231F20",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#666",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#press",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#CartPage",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#334d6d",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#GetThatShitOut",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#la",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    },
+    {
+      "text": "#334D6D",
+      "tag": "hashtag",
+      "context": "Social/Campaign"
+    }
+  ],
+  "mission_vision": {
+    "mission_statements": [],
+    "vision_statements": [
+      "OUR IMPACT ON MENTAL HEALTHBioré is going beyond skincare. We’re committed to improving society through our mental health initiative & using our voice to make a positive impact. Our goal is to normalize conversations about mental health and wellbeing—so you can clear more than just your pores. #GetThatShitOut.",
+      "OUR IMPACT ON MENTAL HEALTHBioré is going beyond skincare. We’re committed to improving society through our mental health initiative & using our voice to make a positive impact. Our goal is to normalize conversations about mental health and wellbeing—so you can clear more than just your pores. #GetThatShitOut.",
+      "OUR IMPACT ON MENTAL HEALTHBioré is going beyond skincare. We’re committed to improving society through our mental health initiative & using our voice to make a positive impact. Our goal is to normalize conversations about mental health and wellbeing—so you can clear more than just your pores. #GetThatShitOut."
+    ],
+    "values": [
+      "OUR IMPACT ON MENTAL HEALTHBioré is going beyond skincare. We’re committed to improving society through our mental health initiative & using our voice to make a positive impact. Our goal is to normalize conversations about mental health and wellbeing—so you can clear more than just your pores. #GetThatShitOut.",
+      "OUR IMPACT ON MENTAL HEALTHBioré is going beyond skincare. We’re committed to improving society through our mental health initiative & using our voice to make a positive impact. Our goal is to normalize conversations about mental health and wellbeing—so you can clear more than just your pores. #GetThatShitOut.",
+      "OUR IMPACT ON MENTAL HEALTHBioré is going beyond skincare. We’re committed to improving society through our mental health initiative & using our voice to make a positive impact. Our goal is to normalize conversations about mental health and wellbeing—so you can clear more than just your pores. #GetThatShitOut.",
+      "OUR IMPACT ON MENTAL HEALTHBioré is going beyond skincare. We’re committed to improving society through our mental health initiative & using our voice to make a positive impact. Our goal is to normalize conversations about mental health and wellbeing—so you can clear more than just your pores. #GetThatShitOut.",
+      "OUR IMPACT ON MENTAL HEALTHBioré is going beyond skincare. We’re committed to improving society through our mental health initiative & using our voice to make a positive impact. Our goal is to normalize conversations about mental health and wellbeing—so you can clear more than just your pores. #GetThatShitOut."
+    ]
+  },
+  "about_us": {
+    "narratives": [],
+    "character_count": 0
+  },
+  "positioning": {
+    "category": "Mid-Market/Hybrid",
+    "appeal_type": "Balanced (Functional + Emotional)",
+    "functional_score": 2,
+    "emotional_score": 2,
+    "price_points": [
+      "$6",
+      "$10.99",
+      "$35",
+      "$17.99",
+      "$7.99"
+    ],
+    "premium_indicators_found": 1,
+    "mass_indicators_found": 1
+  },
+  "brand_promise": {
+    "promise_statements": [],
+    "proof_points": [
+      "The proof’s on the strip"
+    ]
+  },
+  "tone_voice": {
+    "dominant_tones": [
+      "friendly",
+      "caring",
+      "professional"
+    ],
+    "tone_scores": {
+      "professional": 1,
+      "friendly": 67,
+      "bold": 0,
+      "authentic": 0,
+      "caring": 24
+    },
+    "uses_exclamations": 8,
+    "uses_questions": 2,
+    "first_person": 17
+  },
+  "key_messages": [],
+  "initiatives": {
+    "social": [
+      "Creator CommunityMental Health InitiativeSkincare AdviceFAQWhere to BuyContactCreator CommunityMental Health InitiativeSkincare AdviceFAQWhere to BuyContact",
+      "About BioréUnconventional and effective skincare.OUR SUSTAINABILITY COMMITMENTClean pores, clean planet.TransparencyYour skin should have nothing to hide–and neither do we.Our Social ImpactMental Health Initiative"
+    ],
+    "sustainability": [
+      "OUR SUSTAINABILITY COMMITMENTWe are committed to taking steps to be more sustainable every day — we are doing our part for a cleaner, brighter future.Learn MORE",
+      "I love this product! Omg I had a bad pimple coming in on the side of my nose, I applied a patch overnight, woke up to a dirty patch and a clean nose! Also not sure if the product was intended in that way, but I had a black spot on my nose as well, while trying to get ride of my pimple it also got my black spot! 100% recommend!"
+    ],
+    "transparency": [
+      "About BioréUnconventional and effective skincare.OUR SUSTAINABILITY COMMITMENTClean pores, clean planet.TransparencyYour skin should have nothing to hide–and neither do we.Our Social ImpactMental Health Initiative",
+      "Shop AllGift CardAbout BioréSustainabilityTransparencyIn The Press"
+    ]
+  }
+}

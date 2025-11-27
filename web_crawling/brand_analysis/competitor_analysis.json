@@ -1,0 +1,264 @@
+{
+  "Biore Germany": {
+    "brand_name": "Biore Germany",
+    "website": "https://www.biore.com/de-de/",
+    "taglines": [],
+    "mission_vision": [],
+    "about_narrative": [],
+    "key_messages": [],
+    "positioning_indicators": {
+      "price_positioning": "Unknown",
+      "emotional_functional": "Balanced"
+    },
+    "meta_description": "Mach Schluss mit verstopften Poren und unreiner Haut dank der Bior\u00e9 Produktrange, die f\u00fcr verschiedene Hauttypen von normal bis \u00f6lig \u00fcber Mischhaut bis zu unreiner zu Pickeln neigender Haut geeignet ist.",
+    "page_titles": [
+      "BIOR\u00c9 GESICHTSPFLEGE"
+    ],
+    "positioning_analysis": {
+      "category_positioning": "Unknown",
+      "messaging_approach": "Balanced",
+      "key_differentiators": [],
+      "brand_personality": []
+    }
+  },
+  "Nivea": {
+    "brand_name": "Nivea",
+    "website": "https://www.nivea.de/",
+    "taglines": [],
+    "mission_vision": [],
+    "about_narrative": [],
+    "key_messages": [],
+    "positioning_indicators": {
+      "price_positioning": "Unknown",
+      "emotional_functional": "Emotional"
+    },
+    "meta_description": "Willkommen auf der NIVEA Website! Wir bieten Ihnen tolle Tipps und spannende M\u00f6glichkeiten rund um die beliebten Hautpflegeprodukte von NIVEA.",
+    "page_titles": [
+      "NIVEA.de"
+    ],
+    "positioning_analysis": {
+      "category_positioning": "Unknown",
+      "messaging_approach": "Emotional",
+      "key_differentiators": [],
+      "brand_personality": []
+    }
+  },
+  "Eucerin": {
+    "brand_name": "Eucerin",
+    "website": "https://www.eucerin.de/",
+    "taglines": [
+      {
+        "text": "Pigmentflecken & Hyperpigmentierung",
+        "page": "homepage",
+        "context": "[class*=\"tagline\"]"
+      },
+      {
+        "text": "Juckende Haut\nTrockene Haut",
+        "page": "homepage",
+        "context": "[class*=\"tagline\"]"
+      },
+      {
+        "text": "Neurodermitis\nJuckende Haut\nTrockene Haut\n\n+1",
+        "page": "homepage",
+        "context": "[class*=\"tagline\"]"
+      },
+      {
+        "text": "Neurodermitis\nJuckende Haut\nTrockene Haut",
+        "page": "homepage",
+        "context": "[class*=\"tagline\"]"
+      },
+      {
+        "text": "Unreine Haut\nFettige Haut\nEmpfindliche Haut\n\n+1",
+        "page": "about",
+        "context": "[class*=\"tagline\"]"
+      },
+      {
+        "text": "Unreine Haut\nFettige Haut\nEmpfindliche Haut",
+        "page": "about",
+        "context": "[class*=\"tagline\"]"
+      }
+    ],
+    "mission_vision": [],
+    "about_narrative": [],
+    "key_messages": [],
+    "positioning_indicators": {
+      "price_positioning": "Unknown",
+      "emotional_functional": "Functional"
+    },
+    "meta_description": "Vertraue auch du auf die Apothekenkosmetik von Eucerin - Hautgesundheit, sch\u00fctzende Hautpflegeprodukte sowie Anti-Ageing Kosmetik aus einer Hand.",
+    "page_titles": [
+      "Apothekenkosmetik und Hautwissen von Eucerin"
+    ],
+    "positioning_analysis": {
+      "category_positioning": "Unknown",
+      "messaging_approach": "Functional",
+      "key_differentiators": [
+        "Pigmentflecken & Hyperpigmentierung",
+        "Juckende Haut\nTrockene Haut",
+        "Neurodermitis\nJuckende Haut\nTrockene Haut\n\n+1",
+        "Neurodermitis\nJuckende Haut\nTrockene Haut",
+        "Unreine Haut\nFettige Haut\nEmpfindliche Haut\n\n+1",
+        "Unreine Haut\nFettige Haut\nEmpfindliche Haut"
+      ],
+      "brand_personality": []
+    }
+  },
+  "La Roche-Posay": {
+    "brand_name": "La Roche-Posay",
+    "website": "https://www.laroche-posay.de/",
+    "taglines": [],
+    "mission_vision": [],
+    "about_narrative": [],
+    "key_messages": [],
+    "positioning_indicators": {
+      "price_positioning": "Unknown",
+      "emotional_functional": "Balanced"
+    },
+    "meta_description": "Beauty-Produkte von La Roche Posay: Entdecke unsere auf deinen individuellen Hauttyp und deine Hautbed\u00fcrnisse zugeschnittenen Produkte!",
+    "page_titles": [
+      "K\u00f6rperpflege f\u00fcr empfindliche Haut | La Roche Posay"
+    ],
+    "positioning_analysis": {
+      "category_positioning": "Unknown",
+      "messaging_approach": "Balanced",
+      "key_differentiators": [],
+      "brand_personality": []
+    }
+  },
+  "Neutrogena": {
+    "brand_name": "Neutrogena",
+    "website": "https://www.neutrogena.de/",
+    "taglines": [],
+    "mission_vision": [],
+    "about_narrative": [],
+    "key_messages": [],
+    "positioning_indicators": {
+      "price_positioning": "Unknown",
+      "emotional_functional": "Balanced"
+    },
+    "meta_description": "",
+    "page_titles": [
+      "Access Denied"
+    ],
+    "positioning_analysis": {
+      "category_positioning": "Unknown",
+      "messaging_approach": "Balanced",
+      "key_differentiators": [],
+      "brand_personality": []
+    }
+  },
+  "Cetaphil": {
+    "brand_name": "Cetaphil",
+    "website": "https://www.cetaphil.de/",
+    "taglines": [],
+    "mission_vision": [],
+    "about_narrative": [],
+    "key_messages": [],
+    "positioning_indicators": {
+      "price_positioning": "Premium",
+      "emotional_functional": "Emotional"
+    },
+    "meta_description": "Entdecke unsere hochwertige, gut vertr\u00e4gliche Hautpflege, die von Dermatologen f\u00fcr verschiedene Hauttypen und Bed\u00fcrfnisse empfohlen wird.",
+    "page_titles": [
+      "Von Dermatologen empfohlen f\u00fcr empfindliche Haut | Cetaphil DE"
+    ],
+    "positioning_analysis": {
+      "category_positioning": "Premium",
+      "messaging_approach": "Emotional",
+      "key_differentiators": [],
+      "brand_personality": []
+    }
+  },
+  "Sebamed": {
+    "brand_name": "Sebamed",
+    "website": "https://www.sebamed.de/",
+    "taglines": [],
+    "mission_vision": [],
+    "about_narrative": [],
+    "key_messages": [
+      {
+        "text": "Unsere Bestseller",
+        "context": "hero_heading",
+        "page": "homepage"
+      },
+      {
+        "text": "Produktserien",
+        "context": "hero_heading",
+        "page": "homepage"
+      },
+      {
+        "text": "Was genau sch\u00fctzt uns Tag f\u00fcr Tag vor sch\u00e4dlichen Umwelteinfl\u00fcssen?",
+        "context": "hero_heading",
+        "page": "homepage"
+      },
+      {
+        "text": "sebamed \u2013 f\u00fcr ein gesundes Hautmikrobiom",
+        "context": "hero_heading",
+        "page": "homepage"
+      },
+      {
+        "text": "Wie pflege ich meine Haut richtig?",
+        "context": "hero_heading",
+        "page": "homepage"
+      }
+    ],
+    "positioning_indicators": {
+      "price_positioning": "Unknown",
+      "emotional_functional": "Balanced"
+    },
+    "meta_description": "Die sorgf\u00e4ltig entwickelten Produkte von sebamed sind auf die spezifischen Bed\u00fcrfnisse Ihrer Haut abgestimmt, um die nat\u00fcrliche Sch\u00f6nheit Ihres Gesichts nachhaltig zu bewahren und zu f\u00f6rdern.",
+    "page_titles": [
+      "sebamed - die medizinische Hautpflege mit pH-Wert 5,5 - sebamed"
+    ],
+    "positioning_analysis": {
+      "category_positioning": "Unknown",
+      "messaging_approach": "Balanced",
+      "key_differentiators": [],
+      "brand_personality": []
+    }
+  },
+  "Dr. Hauschka": {
+    "brand_name": "Dr. Hauschka",
+    "website": "https://www.dr.hauschka.com/de_DE/",
+    "taglines": [],
+    "mission_vision": [],
+    "about_narrative": [],
+    "key_messages": [],
+    "positioning_indicators": {
+      "price_positioning": "Unknown",
+      "emotional_functional": "Balanced"
+    },
+    "meta_description": "",
+    "page_titles": [
+      "404 - Dr. Hauschka"
+    ],
+    "positioning_analysis": {
+      "category_positioning": "Unknown",
+      "messaging_approach": "Balanced",
+      "key_differentiators": [],
+      "brand_personality": []
+    }
+  },
+  "Weleda": {
+    "brand_name": "Weleda",
+    "website": "https://www.weleda.de/",
+    "taglines": [],
+    "mission_vision": [],
+    "about_narrative": [],
+    "key_messages": [],
+    "positioning_indicators": {
+      "price_positioning": "Premium",
+      "emotional_functional": "Functional"
+    },
+    "meta_description": "Jetzt Naturkosmetik & Gesundheitsprodukte online bei Weleda kaufen \u2661 Gesichtspflege & K\u00f6rperpflege \u2661 Mama & Baby \u2713 Versandkostenfrei ab 39 \u20ac",
+    "page_titles": [
+      "Weleda\u00ae Naturkosmetik online kaufen"
+    ],
+    "positioning_analysis": {
+      "category_positioning": "Premium",
+      "messaging_approach": "Functional",
+      "key_differentiators": [],
+      "brand_personality": []
+    }
+  }
+}

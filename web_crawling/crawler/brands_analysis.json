@@ -1,0 +1,88 @@
+{
+  "export_date": "2025-10-15T18:26:16.240924",
+  "total_brands": 5,
+  "brands": [
+    {
+      "name": "TechCorp",
+      "tagline": "Innovation at Scale",
+      "mission": "Build enterprise software solutions for global businesses",
+      "vision": "Empower organizations through transformative technology",
+      "about_us": "",
+      "positioning": "premium",
+      "appeal": "functional",
+      "promise": "Reliable, scalable enterprise solutions with 99.99% uptime",
+      "differentiation": "Industry-leading uptime guarantee, 24/7 enterprise support, proven track record with Fortune 500 companies",
+      "website": ""
+    },
+    {
+      "name": "SwiftTech",
+      "tagline": "Move Fast, Break Nothing",
+      "mission": "Enable startup agility through accessible technology",
+      "vision": "Every startup has access to enterprise-grade tools",
+      "about_us": "",
+      "positioning": "value",
+      "appeal": "hybrid",
+      "promise": "Enterprise features at startup-friendly pricing",
+      "differentiation": "Rapid implementation, no legacy baggage, developer-friendly API, transparent pricing",
+      "website": ""
+    },
+    {
+      "name": "LuxeDigital",
+      "tagline": "Technology for the Discerning",
+      "mission": "Deliver bespoke digital experiences to premium clients",
+      "vision": "Set the global standard for digital excellence and craftsmanship",
+      "about_us": "",
+      "positioning": "luxury",
+      "appeal": "emotional",
+      "promise": "Unparalleled craft, personalization, and white-glove service",
+      "differentiation": "Handcrafted solutions, exclusive service, luxury brand partnerships, bespoke design",
+      "website": ""
+    },
+    {
+      "name": "ValuePlus",
+      "tagline": "More for Less",
+      "mission": "Democratize access to business tools",
+      "vision": "Break down cost barriers to business software",
+      "about_us": "",
+      "positioning": "mass",
+      "appeal": "functional",
+      "promise": "Essential business tools at accessible prices",
+      "differentiation": "Low cost, easy implementation, broad feature set, community-driven development",
+      "website": ""
+    },
+    {
+      "name": "NicheFlow",
+      "tagline": "Built for Specialists",
+      "mission": "Create purpose-built tools for niche industries",
+      "vision": "Become the leading platform for creative professionals",
+      "about_us": "",
+      "positioning": "niche",
+      "appeal": "emotional",
+      "promise": "Purpose-built for creative workflows",
+      "differentiation": "Industry-specific features, creative community, specialized integrations, designer-approved",
+      "website": ""
+    }
+  ],
+  "analysis_history": [
+    {
+      "timestamp": "2025-10-15T18:26:16.235717",
+      "action": "Added brand: TechCorp"
+    },
+    {
+      "timestamp": "2025-10-15T18:26:16.235734",
+      "action": "Added brand: SwiftTech"
+    },
+    {
+      "timestamp": "2025-10-15T18:26:16.235740",
+      "action": "Added brand: LuxeDigital"
+    },
+    {
+      "timestamp": "2025-10-15T18:26:16.235744",
+      "action": "Added brand: ValuePlus"
+    },
+    {
+      "timestamp": "2025-10-15T18:26:16.235748",
+      "action": "Added brand: NicheFlow"
+    }
+  ]
+}

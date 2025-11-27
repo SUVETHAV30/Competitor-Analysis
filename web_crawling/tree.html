@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bioré Brand Tree</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            overflow-x: auto;
+            color: #333;
+        }
+
+        .tree-container {
+            width: 100%;
+            min-width: 1800px;
+            height: 100vh;
+            position: relative;
+            padding: 40px;
+        }
+
+        .tree-node {
+            position: absolute;
+            background: white;
+            border-radius: 15px;
+            padding: 15px 20px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 3px solid;
+            text-align: center;
+            min-width: 120px;
+        }
+
+        .tree-node:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .root-node {
+            border-color: #6C5CE7;
+            background: linear-gradient(135deg, #6C5CE7, #A29BFE);
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            padding: 25px 40px;
+            top: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+            min-width: 200px;
+        }
+
+        .category-node {
+            font-size: 16px;
+            font-weight: 600;
+            top: 250px;
+            min-width: 160px;
+            padding: 20px 25px;
+        }
+
+        .product-node {
+            font-size: 12px;
+            font-weight: 500;
+            top: 450px;
+            min-width: 140px;
+            padding: 12px 15px;
+            line-height: 1.3;
+        }
+
+        /* Category specific colors */
+        .category-cleansers { border-color: #FF6B6B; background: linear-gradient(135deg, #FF6B6B, #FF8E8E); color: white; }
+        .category-masks { border-color: #4ECDC4; background: linear-gradient(135deg, #4ECDC4, #7BDDD4); color: white; }
+        .category-pore-strips { border-color: #45B7D1; background: linear-gradient(135deg, #45B7D1, #6BC5DA); color: white; }
+        .category-exfoliators { border-color: #96CEB4; background: linear-gradient(135deg, #96CEB4, #B3D9C4); color: white; }
+        .category-moisturizers { border-color: #FFEAA7; background: linear-gradient(135deg, #FFEAA7, #FFF0B7); color: #333; }
+        .category-specialty { border-color: #DDA0DD; background: linear-gradient(135deg, #DDA0DD, #E6B3E6); color: white; }
+
+        .product-cleansers { border-color: #FF6B6B; background: #FFF5F5; }
+        .product-masks { border-color: #4ECDC4; background: #F0FFFE; }
+        .product-pore-strips { border-color: #45B7D1; background: #F0F9FF; }
+        .product-exfoliators { border-color: #96CEB4; background: #F0FFF4; }
+        .product-moisturizers { border-color: #FFEAA7; background: #FFFEF0; }
+        .product-specialty { border-color: #DDA0DD; background: #FDF5FD; }
+
+        .tree-line {
+            position: absolute;
+            background: #333;
+            z-index: 1;
+        }
+
+        .vertical-line {
+            width: 3px;
+            border-radius: 2px;
+        }
+
+        .horizontal-line {
+            height: 3px;
+            border-radius: 2px;
+        }
+
+        .stats-panel {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .stat-value {
+            color: #6C5CE7;
+        }
+
+        .legend {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        .legend-title {
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .legend-color {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+
+        .zoom-controls {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        .zoom-btn {
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            margin: 5px;
+            cursor: pointer;
+            font-size: 20px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .zoom-btn:hover {
+            background: white;
+            transform: scale(1.1);
+        }
+
+        .fade-in {
+            animation: fadeIn 0.8s ease-in-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+
+        .tree-node.animate {
+            animation: slideIn 0.6s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px) scale(0.8);
+        }
+
+        @keyframes slideIn {
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .tree-container {
+                min-width: 1200px;
+            }
+            
+            .root-node {
+                font-size: 20px;
+                padding: 20px 30px;
+            }
+            
+            .category-node {
+                font-size: 14px;
+                min-width: 140px;
+            }
+            
+            .product-node {
+                font-size: 11px;
+                min-width: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="zoom-controls">
+        <button class="zoom-btn" onclick="zoomIn()">+</button>
+        <button class="zoom-btn" onclick="zoomOut()">−</button>
+        <button class="zoom-btn" onclick="resetZoom()" style="font-size: 16px;">⌂</button>
+    </div>
+
+    <div class="stats-panel fade-in">
+        <div class="stat-item">
+            <span>Total Categories:</span>
+            <span class="stat-value">6</span>
+        </div>
+        <div class="stat-item">
+            <span>Total Products:</span>
+            <span class="stat-value">40</span>
+        </div>
+
+
+    <div class="legend fade-in">
+        <div class="legend-title">Categories</div>
+        <div class="legend-item">
+            <div class="legend-color" style="background: #FF6B6B;"></div>
+            <span>Cleansers (8)</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color" style="background: #4ECDC4;"></div>
+            <span>Masks & Treatments (7)</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color" style="background: #45B7D1;"></div>
+            <span>Pore Strips (7)</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color" style="background: #96CEB4;"></div>
+            <span>Exfoliators (6)</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color" style="background: #FFEAA7;"></div>
+            <span>Moisturizers (6)</span>
+        </div>
+        <div class="legend-item">
+            <div class="legend-color" style="background: #DDA0DD;"></div>
+            <span>Specialty Care (6)</span>
+        </div>
+    </div>
+
+    <div class="tree-container" id="treeContainer">
+        <!-- Tree will be generated here -->
+    </div>
+
+    <script>
+        const bioreData = {
+            "Cleansers": {
+                "product_count": 8,
+                "color": "#FF6B6B",
+                "level_3": [
+                    "Deep Cleansing Pore Strips",
+                    "Charcoal Daily Facial Cleanser",
+                    "Baking Soda Pore Cleanser",
+                    "Salicylic Acid Pore Cleanser",
+                    "Oil Control Foaming Cleanser",
+                    "Gentle Daily Cleanser",
+                    "Deep Clean Gel Cleanser",
+                    "Micellar Cleansing Water"
+                ]
+            },
+            "Masks & Treatments": {
+                "product_count": 7,
+                "color": "#4ECDC4",
+                "level_3": [
+                    "Charcoal Self-Heating One Minute Mask",
+                    "Clay Mask with Charcoal",
+                    "Pore Minimizing Treatment",
+                    "Intensive Hydrating Mask",
+                    "Anti-Blackhead Treatment",
+                    "Overnight Renewal Mask",
+                    "Vitamin C Brightening Mask"
+                ]
+            },
+            "Pore Strips": {
+                "product_count": 7,
+                "color": "#45B7D1",
+                "level_3": [
+                    "Original Pore Strips",
+                    "Charcoal Pore Strips",
+                    "Ultra Pore Strips",
+                    "Deep Cleansing Pore Strips (Nose)",
+                    "Pore Strips for Chin & Forehead",
+                    "Instant Clean Pore Strips",
+                    "Extra Strong Pore Strips"
+                ]
+            },
+            "Exfoliators": {
+                "product_count": 6,
+                "color": "#96CEB4",
+                "level_3": [
+                    "Daily Scrub with Charcoal",
+                    "Gentle Exfoliating Scrub",
+                    "Pore Refining Scrub",
+                    "Brightening Daily Scrub",
+                    "Deep Clean Exfoliating Cleanser",
+                    "Micro-Bead Face Scrub"
+                ]
+            },
+            "Moisturizers": {
+                "product_count": 6,
+                "color": "#FFEAA7",
+                "level_3": [
+                    "Oil-Free Daily Moisturizer",
+                    "Hydrating Gel Moisturizer",
+                    "Anti-Aging Daily Cream",
+                    "Sensitive Skin Moisturizer",
+                    "Night Repair Moisturizer",
+                    "SPF Daily Moisturizer"
+                ]
+            },
+            "Specialty Care": {
+                "product_count": 6,
+                "color": "#DDA0DD",
+                "level_3": [
+                    "Acne Fighting Face Wash",
+                    "Dark Spot Corrector",
+                    "Pore Tightening Serum",
+                    "Oil Absorbing Sheets",
+                    "Blackhead Remover Tool",
+                    "Sensitive Eye Makeup Remover"
+                ]
+            }
+        };
+
+        let currentZoom = 1;
+
+        function createTreeStructure() {
+            const container = document.getElementById('treeContainer');
+            const containerWidth = container.offsetWidth;
+            
+            // Create root node
+            const rootNode = document.createElement('div');
+            rootNode.className = 'tree-node root-node animate';
+            rootNode.textContent = 'Bioré';
+            rootNode.style.animationDelay = '0s';
+            container.appendChild(rootNode);
+
+            // Calculate positions
+            const categories = Object.keys(bioreData);
+            const categorySpacing = (containerWidth - 200) / categories.length;
+            let animationDelay = 0.2;
+
+            categories.forEach((categoryName, categoryIndex) => {
+                const categoryData = bioreData[categoryName];
+                const categorySlug = categoryName.toLowerCase().replace(/\s+/g, '-').replace(/&/g, '');
+                
+                // Create category node
+                const categoryNode = document.createElement('div');
+                categoryNode.className = `tree-node category-node category-${categorySlug} animate`;
+                categoryNode.textContent = categoryName;
+                categoryNode.style.left = `${100 + categoryIndex * categorySpacing}px`;
+                categoryNode.style.animationDelay = `${animationDelay}s`;
+                container.appendChild(categoryNode);
+
+                // Create line from root to category
+                const rootToCategoryLine = document.createElement('div');
+                rootToCategoryLine.className = 'tree-line vertical-line';
+                rootToCategoryLine.style.left = `${containerWidth/2 - 1.5}px`;
+                rootToCategoryLine.style.top = '125px';
+                rootToCategoryLine.style.height = '125px';
+                container.appendChild(rootToCategoryLine);
+
+                // Horizontal line to categories
+                const horizontalLine = document.createElement('div');
+                horizontalLine.className = 'tree-line horizontal-line';
+                horizontalLine.style.left = `${Math.min(containerWidth/2, 100 + categoryIndex * categorySpacing + 80)}px`;
+                horizontalLine.style.top = `${187.5}px`;
+                horizontalLine.style.width = `${Math.abs(containerWidth/2 - (100 + categoryIndex * categorySpacing + 80))}px`;
+                container.appendChild(horizontalLine);
+
+                // Vertical line to category
+                const categoryLine = document.createElement('div');
+                categoryLine.className = 'tree-line vertical-line';
+                categoryLine.style.left = `${100 + categoryIndex * categorySpacing + 78}px`;
+                categoryLine.style.top = '187.5px';
+                categoryLine.style.height = '62.5px';
+                container.appendChild(categoryLine);
+
+                animationDelay += 0.1;
+
+                // Create product nodes
+                const products = categoryData.level_3;
+                const productSpacing = categorySpacing / Math.max(products.length, 1);
+
+                products.forEach((productName, productIndex) => {
+                    const productNode = document.createElement('div');
+                    productNode.className = `tree-node product-node product-${categorySlug} animate`;
+                    productNode.textContent = productName;
+                    
+                    const productLeft = 100 + categoryIndex * categorySpacing - (products.length - 1) * productSpacing / 2 + productIndex * productSpacing;
+                    productNode.style.left = `${productLeft}px`;
+                    productNode.style.animationDelay = `${animationDelay}s`;
+                    container.appendChild(productNode);
+
+                    // Create line from category to product
+                    const categoryToProductLine = document.createElement('div');
+                    categoryToProductLine.className = 'tree-line vertical-line';
+                    categoryToProductLine.style.left = `${100 + categoryIndex * categorySpacing + 78}px`;
+                    categoryToProductLine.style.top = '320px';
+                    categoryToProductLine.style.height = '130px';
+                    container.appendChild(categoryToProductLine);
+
+                    // Horizontal line to products
+                    if (products.length > 1) {
+                        const productHorizontalLine = document.createElement('div');
+                        productHorizontalLine.className = 'tree-line horizontal-line';
+                        const startX = 100 + categoryIndex * categorySpacing - (products.length - 1) * productSpacing / 2 + 70;
+                        const endX = 100 + categoryIndex * categorySpacing + (products.length - 1) * productSpacing / 2 + 70;
+                        productHorizontalLine.style.left = `${startX}px`;
+                        productHorizontalLine.style.top = `${387.5}px`;
+                        productHorizontalLine.style.width = `${endX - startX}px`;
+                        container.appendChild(productHorizontalLine);
+                    }
+
+                    // Vertical line to each product
+                    const productLine = document.createElement('div');
+                    productLine.className = 'tree-line vertical-line';
+                    productLine.style.left = `${productLeft + 68}px`;
+                    productLine.style.top = '387.5px';
+                    productLine.style.height = '62.5px';
+                    container.appendChild(productLine);
+
+                    animationDelay += 0.05;
+                });
+            });
+        }
+
+        function zoomIn() {
+            currentZoom = Math.min(currentZoom * 1.2, 3);
+            applyZoom();
+        }
+
+        function zoomOut() {
+            currentZoom = Math.max(currentZoom * 0.8, 0.5);
+            applyZoom();
+        }
+
+        function resetZoom() {
+            currentZoom = 1;
+            applyZoom();
+        }
+
+        function applyZoom() {
+            const container = document.getElementById('treeContainer');
+            container.style.transform = `scale(${currentZoom})`;
+            container.style.transformOrigin = 'center top';
+        }
+
+        // Initialize the tree
+        document.addEventListener('DOMContentLoaded', () => {
+            createTreeStructure();
+            
+            // Add click interactions
+            document.addEventListener('click', (e) => {
+                if (e.target.classList.contains('tree-node')) {
+                    e.target.style.transform = 'scale(1.15)';
+                    setTimeout(() => {
+                        e.target.style.transform = '';
+                    }, 300);
+                }
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+{
+  "brand": "Bior\u00e9",
+  "analysis_date": "2025-09-19T12:07:46.977024",
+  "total_categories": 6,
+  "total_products": 40,
+  "hierarchy": {
+    "level_1": "Bior\u00e9",
+    "level_2": {
+      "Cleansers": {
+        "product_count": 8,
+        "color": "#FF6B6B",
+        "level_3": [
+          "Deep Cleansing Pore Strips",
+          "Charcoal Daily Facial Cleanser",
+          "Baking Soda Pore Cleanser",
+          "Salicylic Acid Pore Cleanser",
+          "Oil Control Foaming Cleanser",
+          "Gentle Daily Cleanser",
+          "Deep Clean Gel Cleanser",
+          "Micellar Cleansing Water"
+        ]
+      },
+      "Masks & Treatments": {
+        "product_count": 7,
+        "color": "#4ECDC4",
+        "level_3": [
+          "Charcoal Self-Heating One Minute Mask",
+          "Clay Mask with Charcoal",
+          "Pore Minimizing Treatment",
+          "Intensive Hydrating Mask",
+          "Anti-Blackhead Treatment",
+          "Overnight Renewal Mask",
+          "Vitamin C Brightening Mask"
+        ]
+      },
+      "Pore Strips": {
+        "product_count": 7,
+        "color": "#45B7D1",
+        "level_3": [
+          "Original Pore Strips",
+          "Charcoal Pore Strips",
+          "Ultra Pore Strips",
+          "Deep Cleansing Pore Strips (Nose)",
+          "Pore Strips for Chin & Forehead",
+          "Instant Clean Pore Strips",
+          "Extra Strong Pore Strips"
+        ]
+      },
+      "Exfoliators": {
+        "product_count": 6,
+        "color": "#96CEB4",
+        "level_3": [
+          "Daily Scrub with Charcoal",
+          "Gentle Exfoliating Scrub",
+          "Pore Refining Scrub",
+          "Brightening Daily Scrub",
+          "Deep Clean Exfoliating Cleanser",
+          "Micro-Bead Face Scrub"
+        ]
+      },
+      "Moisturizers": {
+        "product_count": 6,
+        "color": "#FFEAA7",
+        "level_3": [
+          "Oil-Free Daily Moisturizer",
+          "Hydrating Gel Moisturizer",
+          "Anti-Aging Daily Cream",
+          "Sensitive Skin Moisturizer",
+          "Night Repair Moisturizer",
+          "SPF Daily Moisturizer"
+        ]
+      },
+      "Speciality Care": {
+        "product_count": 6,
+        "color": "#DDA0DD",
+        "level_3": [
+          "Acne Fighting Face Wash",
+          "Dark Spot Corrector",
+          "Pore Tightening Serum",
+          "Oil Absorbing Sheets",
+          "Blackhead Remover Tool",
+          "Sensitive Eye Makeup Remover"
+        ]
+      }
+    }
+  }
+}
